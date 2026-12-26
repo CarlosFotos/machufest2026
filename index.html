@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MACHU FEST — Salsa & Bachata | Sábado 26-12-26</title>
+  <meta name="description" content="Solicitá tu invitación para Machu Fest: Salsa & Bachata en Tirana y Alemania, Barrio Santa Rosa. Sábado 26-12-26 de 23:00 a 10:00 hs. Entrada gratis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Yellowtail&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #070512;
+      --card: rgba(16, 12, 34, 0.88);
+      --magenta: #ff2da5;
+      --cyan: #16e6ff;
+      --purple: #7d3cff;
+      --text: #f7f7fb;
+      --muted: #b8b5d0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 10%, rgba(255, 45, 165, 0.25), transparent 38%),
+        radial-gradient(circle at 85% 15%, rgba(22, 230, 255, 0.22), transparent 35%),
+        radial-gradient(circle at 50% 90%, rgba(125, 60, 255, 0.25), transparent 45%),
+        var(--bg);
+      min-height: 100vh;
+      line-height: 1.5;
+      padding: 20px 14px 48px;
+    }
+
+    .container {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .hero-card {
+      background: var(--card);
+      border: 1px solid rgba(255, 45, 165, 0.45);
+      box-shadow: 0 0 28px rgba(255, 45, 165, 0.18), 0 0 42px rgba(22, 230, 255, 0.1);
+      border-radius: 22px;
+      padding: 26px 20px;
+      text-align: center;
+      margin-bottom: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .date-badge {
+      display: inline-block;
+      background: rgba(255, 45, 165, 0.16);
+      border: 1px solid var(--magenta);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+
+    .title {
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 0.96;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      text-shadow: 0 0 18px rgba(255, 45, 165, 0.6), 0 0 32px rgba(22, 230, 255, 0.35);
+    }
+
+    .subtitle {
+      font-family: 'Yellowtail', cursive;
+      font-size: 2.2rem;
+      color: var(--magenta);
+      text-shadow: 0 0 14px rgba(255, 45, 165, 0.75);
+      margin-top: -2px;
+      margin-bottom: 18px;
+    }
+
+    /* Si subís el flyer a tu repo como flyer.jpg, se mostrará acá */
+    .flyer-wrap {
+      margin: 14px 0 18px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(22, 230, 255, 0.45);
+      display: none;
+    }
+    .flyer-wrap.visible {
+      display: block;
+    }
+    .flyer-wrap img {
+      width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    .info-grid {
+      display: grid;
+      gap: 10px;
+      text-align: left;
+      margin-top: 10px;
+    }
+
+    .info-item {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(22, 230, 255, 0.28);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.95rem;
+    }
+
+    .info-item strong {
+      color: var(--cyan);
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 2px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(22, 230, 255, 0.12);
+      border: 1px solid var(--cyan);
+      color: #fff;
+    }
+
+    .pill.magenta {
+      background: rgba(255, 45, 165, 0.15);
+      border-color: var(--magenta);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(22, 230, 255, 0.35);
+      box-shadow: 0 0 24px rgba(22, 230, 255, 0.08);
+      border-radius: 22px;
+      padding: 22px 20px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .card p.lead {
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #e8e6f7;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(7, 5, 18, 0.85);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(22, 230, 255, 0.18);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 76px;
+    }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-wa {
+      background: linear-gradient(90deg, #ff2da5, #7d3cff 50%, #16e6ff);
+      color: #fff;
+      box-shadow: 0 6px 22px rgba(255, 45, 165, 0.35);
+      margin-top: 6px;
+    }
+
+    .btn-ig {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 45, 165, 0.55);
+      color: #fff;
+      margin-top: 10px;
+      font-size: 0.88rem;
+    }
+
+    .note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .map-btn {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--cyan);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--cyan);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .footer a {
+      color: var(--magenta);
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- CABECERA / INFO DEL EVENTO -->
+    <section class="hero-card">
+      <div class="date-badge">Sábado 26-12-26</div>
+      <h1 class="title">MACHU FEST</h1>
+      <div class="subtitle">Salsa &amp; Bachata</div>
+
+      <!-- Opcional: guardá tu flyer como "flyer.jpg" en la misma carpeta de GitHub y se mostrará solo -->
+      <div class="flyer-wrap" id="flyerWrap">
+        <img src="flyer.jpg" alt="Flyer MACHU FEST Salsa y Bachata" onload="document.getElementById('flyerWrap').classList.add('visible')" />
+      </div>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <strong>📍 Ubicación</strong>
+          Tirana y Alemania, Barrio Santa Rosa (Florencio Varela)
+          <br />
+          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Tirana+y+Alemania+Barrio+Santa+Rosa+Florencio+Varela" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
+        </div>
+        <div class="info-item">
+          <strong>🕒 Horario</strong>
+          Desde las 23:00 hasta las 10:00 hs
+        </div>
+      </div>
+
+      <div class="pill-row">
+        <span class="pill magenta">ENTRADA GRATIS</span>
+        <span class="pill">Pueden traer para tomar</span>
+        <span class="pill">Me reservo el derecho de admisión</span>
+      </div>
+    </section>
+
+    <!-- FORMULARIO PARA PEDIR INVITACIÓN -->
+    <section class="card">
+      <h2>Pedí tu invitación</h2>
+      <p class="lead">Completá tus datos y te abre WhatsApp directo con Carlos Machuca para sumarte a la lista.</p>
+
+      <form id="inviteForm">
+        <div class="form-group">
+          <label for="nombre">Nombre y Apellido *</label>
+          <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required />
+        </div>
+
+        <div class="form-group">
+          <label for="instagram">Tu Instagram (opcional)</label>
+          <input type="text" id="instagram" placeholder="Ej: @juanperez" />
+        </div>
+
+        <div class="form-group">
+          <label for="acompanantes">¿Vas solo/a o con acompañantes?</label>
+          <select id="acompanantes">
+            <option value="Voy solo/a">Voy solo/a</option>
+            <option value="Voy con 1 acompañante (2 en total)">Voy con 1 acompañante (2 en total)</option>
+            <option value="Voy con 2 acompañantes (3 en total)">Voy con 2 acompañantes (3 en total)</option>
+            <option value="Voy con grupo (lo aclaro abajo)">Voy con grupo (lo aclaro abajo)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="nota">¿Qué traés para tomar o algún comentario? (opcional)</label>
+          <textarea id="nota" placeholder="Ej: Llevo fernet / hielo / voy con dos amigos..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-wa">
+          Enviar solicitud por WhatsApp
+        </button>
+      </form>
+
+      <a class="btn btn-ig" href="https://www.instagram.com/carlosmachucafotografia/" target="_blank" rel="noopener">
+        Escribir por Instagram (@carlosmachucafotografia)
+      </a>
+
+      <p class="note">
+        Al enviar el formulario se abrirá un chat con <strong>Carlos Machuca (+54 9 11 6713-7742)</strong> con tus datos listos para confirmar en la lista.
+      </p>
+    </section>
+
+    <footer class="footer">
+      Organiza <a href="https://www.instagram.com/carlosmachucafotografia/" target="_blank" rel="noopener">Carlos Machuca Fotografía</a> · MACHU FEST 2026
+    </footer>
+  </main>
+
+  <script>
+    const PHONE_NUMBER = '5491167137742'; // +54 9 11 6713-7742
+
+    document.getElementById('inviteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const nombre = document.getElementById('nombre').value.trim();
+      const instagram = document.getElementById('instagram').value.trim();
+      const acompanantes = document.getElementById('acompanantes').value;
+      const nota = document.getElementById('nota').value.trim();
+
+      const lines = [
+        '¡Hola Carlos! Quiero pedir mi invitación para *MACHU FEST (Salsa & Bachata)*',
+        '📅 Sábado 26-12-26 | 23:00 a 10:00 hs',
+        '📍 Tirana y Alemania, Barrio Santa Rosa',
+        '',
+        `👤 *Nombre:* ${nombre}`,
+        instagram ? `📸 *Instagram:* ${instagram}` : null,
+        `👥 *Asistencia:* ${acompanantes}`,
+        nota ? `📝 *Nota:* ${nota}` : null,
+        '',
+        '¡Gracias!'
+      ].filter(Boolean);
+
+      const text = encodeURIComponent(lines.join('\n'));
+      const waUrl = `https://wa.me/${PHONE_NUMBER}?text=${text}`;
+
+      window.open(waUrl, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
