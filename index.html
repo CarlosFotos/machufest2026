@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MACHU FEST — Salsa & Bachata | Sábado 26-12-26</title>
-  <meta name="description" content="Solicitá tu invitación para Machu Fest: Salsa & Bachata en Tirana y Alemania, Barrio Santa Rosa. Sábado 26-12-26 de 23:00 a 10:00 hs. Entrada gratis." />
+  <title>MACHU FEST — Año Nuevo 01-01 | Salsa & Bachata</title>
+  <meta name="description" content="Solicitá tu invitación para Machu Fest Año Nuevo: Salsa & Bachata el 01-01 desde las 1:00 AM hasta las 10 de la mañana. Entrada gratis y pista al aire libre." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Yellowtail&display=swap" rel="stylesheet">
@@ -255,16 +255,6 @@
       margin-top: 12px;
     }
 
-    .map-btn {
-      display: inline-block;
-      margin-top: 10px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--cyan);
-      text-decoration: none;
-      border-bottom: 1px dashed var(--cyan);
-    }
-
     .footer {
       text-align: center;
       font-size: 0.8rem;
@@ -283,30 +273,33 @@
   <main class="container">
     <!-- CABECERA / INFO DEL EVENTO -->
     <section class="hero-card">
-      <div class="date-badge">Sábado 26-12-26</div>
+      <div class="date-badge">Año Nuevo · 01-01 · 1:00 AM</div>
       <h1 class="title">MACHU FEST</h1>
       <div class="subtitle">Salsa &amp; Bachata</div>
 
       <!-- Opcional: guardá tu flyer como "flyer.jpg" en la misma carpeta de GitHub y se mostrará solo -->
       <div class="flyer-wrap" id="flyerWrap">
-        <img src="flyer.jpg" alt="Flyer MACHU FEST Salsa y Bachata" onload="document.getElementById('flyerWrap').classList.add('visible')" />
+        <img src="flyer.jpg" alt="Flyer MACHU FEST Año Nuevo Salsa y Bachata" onload="document.getElementById('flyerWrap').classList.add('visible')" />
       </div>
 
       <div class="info-grid">
         <div class="info-item">
-          <strong>📍 Ubicación</strong>
-          Tirana y Alemania, Barrio Santa Rosa (Florencio Varela)
-          <br />
-          <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Tirana+y+Alemania+Barrio+Santa+Rosa+Florencio+Varela" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>
+          <strong>🥂 Inicio</strong>
+          Venite después del brindis a las 1:00 AM
         </div>
         <div class="info-item">
           <strong>🕒 Horario</strong>
-          Desde las 23:00 hasta las 10:00 hs
+          Para bailar hasta las 10 de la mañana
+        </div>
+        <div class="info-item">
+          <strong>📍 Ubicación</strong>
+          Se envía por privado al confirmar la invitación
         </div>
       </div>
 
       <div class="pill-row">
         <span class="pill magenta">ENTRADA GRATIS</span>
+        <span class="pill">PISTA AL AIRE LIBRE</span>
         <span class="pill">Pueden traer para tomar</span>
         <span class="pill">Me reservo el derecho de admisión</span>
       </div>
@@ -314,8 +307,8 @@
 
     <!-- FORMULARIO PARA PEDIR INVITACIÓN -->
     <section class="card">
-      <h2>Pedí tu invitación</h2>
-      <p class="lead">Completá tus datos y te abre WhatsApp directo con Carlos Machuca para sumarte a la lista.</p>
+      <h2>Recibí tu invitación</h2>
+      <p class="lead">Completá tus datos y te abre WhatsApp directo con Carlos Machuca para sumarte a la lista y recibir la ubicación.</p>
 
       <form id="inviteForm">
         <div class="form-group">
@@ -358,7 +351,7 @@
     </section>
 
     <footer class="footer">
-      Organiza <a href="https://www.instagram.com/carlosmachucafotografia/" target="_blank" rel="noopener">Carlos Machuca Fotografía</a> · MACHU FEST 2026
+      Organiza <a href="https://www.instagram.com/carlosmachucafotografia/" target="_blank" rel="noopener">Carlos Machuca Fotografía</a> · MACHU FEST 2027
     </footer>
   </main>
 
@@ -374,9 +367,9 @@
       const nota = document.getElementById('nota').value.trim();
 
       const lines = [
-        '¡Hola Carlos! Quiero pedir mi invitación para *MACHU FEST (Salsa & Bachata)*',
-        '📅 Sábado 26-12-26 | 23:00 a 10:00 hs',
-        '📍 Tirana y Alemania, Barrio Santa Rosa',
+        '¡Hola Carlos! Quiero pedir mi invitación para *MACHU FEST — Año Nuevo (Salsa & Bachata)*',
+        '🥂 01-01 | Desde las 1:00 AM hasta las 10:00 AM',
+        '🎶 Pista al aire libre · Entrada gratis',
         '',
         `👤 *Nombre:* ${nombre}`,
         instagram ? `📸 *Instagram:* ${instagram}` : null,
